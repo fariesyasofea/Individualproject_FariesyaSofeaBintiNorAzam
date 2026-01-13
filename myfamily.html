@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+  <meta set
+<head>
+  <meta charset="utf-8">
+   <title>FAMILY</title>
+
+<br><br>
+
+<style>
+
+body {
+  margin: 0;
+  padding: 0;
+  background-image: url('PINK.jpg');
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+}
+h2, p {
+  margin: 10px;
+}
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: linear-gradient(
+  135deg,
+  #FFFAF5 0%,
+  #FFE6DC 50%,
+  #FFD1C6 80%,
+  #FFF0EA 100%
+);
+  display: flex;
+  justify-content: center;
+  box-shadow: 0 6px 20px rgba(139, 0, 0, 0.2);
+}
+ul li a {
+  display: block;
+  color: #8B0000;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  border-radius: 50px;
+  margin: 8px 5px;
+  transition: all 0.3s ease;
+  font-weight: 700;
+  text-shadow: 0 1px 2px rgba(255, 255, 255, 0.5);
+}
+ul li a:hover {
+  background-color: maroon;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(139, 0, 0, 0.4);
+  text-shadow: none;
+}
+
+@keyframes fadeInImage {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.scrapbook-container {
+  max-width: 1200px;
+  margin: -40px auto;
+  padding: 40px 20px;
+  position: relative;
+}
+
+.photo-wall {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 40px;
+  padding: 20px;
+}
+
+.polaroid {
+  background: white;
+  padding: 15px 15px 60px 15px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2), 0 8px 20px rgba(0, 0, 0, 0.15);
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.polaroid:nth-child(1) { transform: rotate(2deg); }
+.polaroid:nth-child(2) { transform: rotate(-3deg); }
+.polaroid:nth-child(3) { transform: rotate(1deg); }
+.polaroid:nth-child(4) { transform: rotate(-2deg); }
+.polaroid:nth-child(5) { transform: rotate(3deg); }
+.polaroid:nth-child(6) { transform: rotate(-1deg); }
+.polaroid:nth-child(7) { transform: rotate(2deg); }
+.polaroid:nth-child(8) { transform: rotate(-2deg); }
+.polaroid:nth-child(9) { transform: rotate(3deg); }
+
+.polaroid:hover {
+  transform: rotate(0deg) scale(1.05) translateY(-10px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3), 0 15px 40px rgba(0, 0, 0, 0.2);
+  z-index: 10;
+}
+
+.polaroid-photo {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  display: block;
+}
+
+.polaroid-caption {
+  position: absolute;
+  bottom: 15px;
+  left: 15px;
+  right: 15px;
+  text-align: center;
+  font-family: 'Courier New', monospace;
+  font-size: 14px;
+  color: maroon;
+  padding: 10px;
+}
+
+.polaroid::before {
+  content: '';
+  position: absolute;
+  top: -10px;
+  left: 50%;
+  transform: translateX(-50%) rotate(-2deg);
+  width: 80px;
+  height: 25px;
+  background: rgba(255, 228, 181, 0.7);
+  border-left: 2px dashed rgba(139, 69, 19, 0.3);
+  border-right: 2px dashed rgba(139, 69, 19, 0.3);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.scrapbook-container::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: 
+    repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 2px,
+      rgba(255, 255, 255, 0.03) 2px,
+      rgba(255, 255, 255, 0.03) 4px
+    );
+  pointer-events: none;
+  z-index: 1;
+}
+
+.photo-wall {
+  position: relative;
+  z-index: 2;
+}
+
+@media (max-width: 768px) {
+  .photo-wall {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+  }
+  
+  .polaroid-photo {
+    height: 250px;
+  }
+  
+  .deco-heart, .sticker {
+    display: none;
+  }
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Permanent+Marker&display=swap');
+
+.handwritten {
+  font-family: 'Permanent Marker', cursive;
+  font-size: 16px;
+  color: #2c1810;
+}
+.footer {
+  margin-top: 50px;
+}
+
+.footer-bottom {
+  background-color: rgba(255, 248, 240, 0.85); 
+  padding: 20px;
+  text-align: center;
+  border-top: 2px solid rgba(139, 0, 0, 0.25);
+}
+
+.footer-bottom p {
+  color: #6b1f1f; 
+  font-size: 15px;
+  font-weight: 600;
+  margin: 0;
+  letter-spacing: 0.5px;
+}
+
+.family-quote {
+  font-size: 15px;
+  font-style: italic;
+  font-family: 'Georgia', serif;
+  color: #6b1f1f;
+}
+.marquee {
+  width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.marquee p {
+  display: inline-block;
+  padding-left: 100%;
+  animation: moveText 20s linear infinite;
+}
+
+@keyframes moveText {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+.music-player {
+  text-align: center;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+.music-player audio {
+  width: 400px;
+  height: 50px;
+  border-radius: 25px;
+  outline: none;
+  filter: sepia(50%) saturate(150%) hue-rotate(320deg);
+}
+
+.music-info {
+  font-family: 'Georgia', serif;
+  color: maroon;
+  font-size: 14px;
+  font-style: italic;
+  margin-top: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<center>
+<ul>
+  <li><a href="homepage.html">HOME </a></li>
+  <li><a href="aboutme.html">ABOUT ME </a></li>
+  <li><a href="myexperience.html">EXPERIENCE </a></li>
+  <li><a href="myeducation.html">EDUCATION </a></li>
+  <li><a href="myfamily.html">FAMILY </a></li>
+  <li><a href="mygallery.html">GALLERY </a></li>
+  <li><a href="myhobby.html">HOBBY </a></li>
+</ul>
+
+<div class="header">
+  <h1 style="color:maroon; font-size: 45px; margin-top: 20px;">FAMILY 👨‍👩‍👧‍👧</h1>
+  <h4><em>Family is where my heart feels most at home, a place filled with love, laughter, and the kind of support no one else can replace.</em></h4>
+</div>
+</center>
+
+<div class="marquee">
+  <p class="family-quote">
+    "Family is not an important thing. It's everything." — Michael J. Fox
+  </p>
+</div>
+
+<div class="scrapbook-container">
+
+  <div class="photo-wall">
+    
+
+    <div class="polaroid">
+      <img src="fam1.jpg" alt="Family 1" class="polaroid-photo">
+      <div class="polaroid-caption handwritten">
+        Eid moments wrapped in love &#127769;&#10024;
+      </div>
+    </div>
+
+
+    <div class="polaroid">
+      <img src="fam2.jpg" alt="Family 2" class="polaroid-photo">
+      <div class="polaroid-caption handwritten">
+        A night full of stories &#128158;&#11088;
+      </div>
+    </div>
+
+
+    <div class="polaroid">
+      <img src="fam3.jpg" alt="Family 3" class="polaroid-photo">
+      <div class="polaroid-caption handwritten">
+        My favorite people in one frame &#128106;&#127968;
+      </div>
+    </div>
+
+    <div class="polaroid">
+      <img src="fam4.jpg" alt="Family 4" class="polaroid-photo">
+      <div class="polaroid-caption handwritten">
+        My sister's graduation day &#127891;&#127882;
+      </div>
+    </div>
+
+    <div class="polaroid">
+      <img src="fam5.jpg" alt="Family 5" class="polaroid-photo">
+      <div class="polaroid-caption handwritten">
+        Celebrating my mom's big day &#127874;&#127881;
+      </div>
+    </div>
+
+    <div class="polaroid">
+      <img src="fam6.jpg" alt="Family 6" class="polaroid-photo">
+      <div class="polaroid-caption handwritten">
+        Another little Eid moment &#10084;&#128332;&#10024;
+      </div>
+    </div>
+
+    <div class="polaroid">
+      <img src="fam7.jpg" alt="Family 7" class="polaroid-photo">
+      <div class="polaroid-caption handwritten">
+        A little Cameron escape &#127807;&#128507;
+      </div>
+    </div>
+	
+	<div class="polaroid">
+      <img src="fam8.jpg" alt="Family 8" class="polaroid-photo">
+      <div class="polaroid-caption handwritten">
+        My lovely parents &#129782;&#128151;
+      </div>
+    </div>
+	
+	<div class="polaroid">
+      <img src="fam9.jpg" alt="Family 9" class="polaroid-photo">
+      <div class="polaroid-caption handwritten">
+        My two little troublemakers  &#128518;&#128153;
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="music-player">
+  <audio controls loop>
+    <source src="I-like-me-better.mp3" type="audio/mpeg">
+  </audio>
+  <div class="music-info">🎵 I Like Me Better - Lauv</div>
+</div>
+
+<footer class="footer">
+  <div class="footer-bottom">
+    <p>© 2025 Fariesya Sofea Binti Nor Azam. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>

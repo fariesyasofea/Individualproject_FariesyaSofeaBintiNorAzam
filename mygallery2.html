@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>GALLERY - FRIENDS</title>
+
+<br><br>
+
+<style>
+
+body {
+  margin: 0;
+  padding: 0;
+  background-image: url('PINK.jpg');
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+}
+h2, p {
+  margin: 10px;
+}
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: linear-gradient(
+  135deg,
+  #FFFAF5 0%,
+  #FFE6DC 50%,
+  #FFD1C6 80%,
+  #FFF0EA 100%
+);
+  display: flex;
+  justify-content: center;
+  box-shadow: 0 6px 20px rgba(139, 0, 0, 0.2);
+}
+ul li a {
+  display: block;
+  color: #8B0000;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  border-radius: 50px;
+  margin: 8px 5px;
+  transition: all 0.3s ease;
+  font-weight: 700;
+  text-shadow: 0 1px 2px rgba(255, 255, 255, 0.5);
+}
+ul li a:hover {
+  background-color: maroon;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(139, 0, 0, 0.4);
+  text-shadow: none;
+}
+
+@keyframes fadeInImage {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.category-cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin: 20px auto;
+  max-width: 400px;
+}
+
+.category-card {
+  background: white;
+  border-radius: 50px;
+  padding: 10px 20px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.category-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.category-card span.emoji {
+  font-size: 18px;
+  margin-right: 5px;
+}
+
+.category-card span.text {
+  color: #d4a5a5;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.gallery-container {
+  max-width: 1400px;
+  margin: 1px auto;
+  padding: 0 20px;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.gallery-item {
+  position: relative;
+  overflow: hidden;
+  border-radius: 5px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  transition: all 0.3s ease;
+  aspect-ratio: 3/4;
+}
+
+.gallery-item:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.25);
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.03);
+}
+
+.music-player {
+  text-align: center;
+  margin: 20px auto;
+  padding: 15px;
+}
+
+.music-player audio {
+  width: 400px;
+  height: 50px;
+  border-radius: 25px;
+  outline: none;
+  filter: sepia(50%) saturate(150%) hue-rotate(320deg);
+}
+
+.music-info {
+  font-family: 'Georgia', serif;
+  color: maroon;
+  font-size: 14px;
+  font-style: italic;
+  margin-top: 10px;
+}
+
+.footer {
+  margin-top: 100px;
+}
+
+.footer-bottom {
+  background-color: rgba(255, 248, 240, 0.85); 
+  padding: 20px;
+  text-align: center;
+  border-top: 2px solid rgba(139, 0, 0, 0.25);
+}
+
+.footer-bottom p {
+  color: #6b1f1f; 
+  font-size: 15px;
+  font-weight: 600;
+  margin: 0;
+  letter-spacing: 0.5px;
+}
+
+</style>
+</head>
+
+<center>
+
+<ul>
+  <li><a href="homepage.html">HOME </a></li>
+  <li><a href="aboutme.html">ABOUT ME </a></li>
+  <li><a href="myexperience.html">EXPERIENCE </a></li>
+  <li><a href="myeducation.html">EDUCATION </a></li>
+  <li><a href="myfamily.html">FAMILY </a></li>
+  <li><a href="mygallery.html">GALLERY </a></li>
+  <li><a href="myhobby.html">HOBBY </a></li>
+</ul>
+
+</center>
+
+<center>
+<div class="header">
+  <h1 style="color:maroon;font-size: 45px; margin-top: 20px;">GALLERY &#128248;</h1>
+  <h4><em>These are the faces that fill my days with laughter, the friends who turn ordinary moments into unforgettable memories.</em></h4>
+</div>
+
+<div class="category-cards">
+  <a href="mygallery.html" style="text-decoration: none;">
+    <div class="category-card">
+      <span class="emoji">📍</span>
+      <span class="text">Places</span>
+    </div>
+  </a>
+  <a href="mygallery2.html" style="text-decoration: none;">
+    <div class="category-card">
+      <span class="emoji">👥</span>
+      <span class="text">Friends</span>
+    </div>
+  </a>
+</div>
+
+<div class="music-player">
+  <audio controls loop>
+    <source src="count-on-me.mp3" type="audio/mpeg">
+  </audio>
+  <div class="music-info">🎵 Count On Me - Bruno Mars</div>
+</div>
+
+</center>
+
+<div class="gallery-container">
+  <div class="gallery-grid">
+    
+    <div class="gallery-item">
+      <a target="_blank" href="gf1.jpg">
+        <img src="gf1.jpg" alt="Friends 1">
+      </a>
+    </div>
+
+    <div class="gallery-item">
+      <a target="_blank" href="gf2.jpg">
+        <img src="gf2.jpg" alt="Friends 2">
+      </a>
+    </div>
+
+    <div class="gallery-item">
+      <a target="_blank" href="gf3.jpg">
+        <img src="gf3.jpg" alt="Friends 3">
+      </a>
+    </div>
+
+    <div class="gallery-item">
+      <a target="_blank" href="gf4.jpg">
+        <img src="gf4.jpg" alt="Friends 4">
+      </a>
+    </div>
+
+    <div class="gallery-item">
+      <a target="_blank" href="gf5.jpg">
+        <img src="gf5.jpg" alt="Friends 5">
+      </a>
+    </div>
+
+    <div class="gallery-item">
+      <a target="_blank" href="gf6.jpg">
+        <img src="gf6.jpg" alt="Friends 6">
+      </a>
+    </div>
+
+    <div class="gallery-item">
+      <a target="_blank" href="gf7.jpg">
+        <img src="gf7.jpg" alt="Friends 7">
+      </a>
+    </div>
+
+    <div class="gallery-item">
+      <a target="_blank" href="gf8.jpg">
+        <img src="gf8.jpg" alt="Friends 8">
+      </a>
+    </div>
+
+    <div class="gallery-item">
+      <a target="_blank" href="gf9.jpg">
+        <img src="gf9.jpg" alt="Friends 9">
+      </a>
+    </div>
+
+    <div class="gallery-item">
+      <a target="_blank" href="gf10.jpg">
+        <img src="gf10.jpg" alt="Friends 10">
+      </a>
+    </div>
+
+    <div class="gallery-item">
+      <a target="_blank" href="gf11.jpg">
+        <img src="gf11.jpg" alt="Friends 11">
+      </a>
+    </div>
+
+    <div class="gallery-item">
+      <a target="_blank" href="gf12.jpg">
+        <img src="gf12.jpg" alt="Friends 12">
+      </a>
+    </div>
+
+    <div class="gallery-item">
+      <a target="_blank" href="gf13.jpg">
+        <img src="gf13.jpg" alt="Friends 13">
+      </a>
+    </div>
+
+    <div class="gallery-item">
+      <a target="_blank" href="gf14.jpg">
+        <img src="gf14.jpg" alt="Friends 14">
+      </a>
+    </div>
+
+    <div class="gallery-item">
+      <a target="_blank" href="gf15.jpg">
+        <img src="gf15.jpg" alt="Friends 15">
+      </a>
+    </div>
+
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="footer-bottom">
+    <p>© 2025 Fariesya Sofea Binti Nor Azam. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>

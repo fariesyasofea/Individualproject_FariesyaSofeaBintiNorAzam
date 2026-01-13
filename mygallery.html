@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+   <title>GALLERY - PLACES</title>
+
+<br><br>
+
+<style>
+
+body {
+  margin: 0;
+  padding: 0;
+  background-image: url('PINK.jpg');
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+}
+h2, p {
+  margin: 10px;
+}
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: linear-gradient(
+  135deg,
+  #FFFAF5 0%,
+  #FFE6DC 50%,
+  #FFD1C6 80%,
+  #FFF0EA 100%
+);
+  display: flex;
+  justify-content: center;
+  box-shadow: 0 6px 20px rgba(139, 0, 0, 0.2);
+}
+ul li a {
+  display: block;
+  color: #8B0000;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  border-radius: 50px;
+  margin: 8px 5px;
+  transition: all 0.3s ease;
+  font-weight: 700;
+  text-shadow: 0 1px 2px rgba(255, 255, 255, 0.5);
+}
+ul li a:hover {
+  background-color: maroon;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(139, 0, 0, 0.4);
+  text-shadow: none;
+}
+
+@keyframes fadeInImage {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.category-cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin: 20px auto;
+  max-width: 400px;
+}
+
+.category-card {
+  background: white;
+  border-radius: 50px;
+  padding: 10px 20px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.category-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.category-card span.emoji {
+  font-size: 18px;
+  margin-right: 5px;
+}
+
+.category-card span.text {
+  color: #d4a5a5;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+div.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+}
+
+div.gallery-item {
+  margin: 5px;
+  border: 1px solid black;
+  width: 250px;
+}
+
+div.gallery-item:hover {
+  border: 1px solid #777;
+}
+
+div.gallery-item img {
+  width: 100%;
+  height: auto;
+}
+
+div.gallery-item div.desc {
+  padding: 10px;
+  text-align: center;
+}
+
+body{
+ background-image:url('PINK.jpg');
+ background-repeat:no-repeat;
+ background-attachment:fixed;
+ background-size:cover;
+}
+
+.music-player {
+  text-align: center;
+  margin: 20px auto;
+  padding: 15px;
+}
+
+.music-player audio {
+  width: 400px;
+  height: 50px;
+  border-radius: 25px;
+  outline: none;
+  filter: sepia(50%) saturate(150%) hue-rotate(320deg);
+}
+
+.music-info {
+  font-family: 'Georgia', serif;
+  color: maroon;
+  font-size: 14px;
+  font-style: italic;
+  margin-top: 10px;
+}
+
+.footer {
+  margin-top: 100px;
+  width: 100%;
+  margin-left: 0;
+  margin-right: 0;
+}
+
+.footer-bottom {
+  background-color: rgba(255, 248, 240, 0.85);
+  padding: 20px;
+  text-align: center;
+  border-top: 2px solid rgba(139, 0, 0, 0.25);
+  width: 100%;
+}
+
+.footer-bottom p {
+  color: #6b1f1f;
+  font-size: 15px;
+  font-weight: 600;
+  margin: 0;
+  letter-spacing: 0.5px;
+}
+</style>
+</head>
+
+<center>
+
+<ul>
+  <li><a href="homepage.html">HOME </a></li>
+  <li><a href="aboutme.html">ABOUT ME </a></li>
+  <li><a href="myexperience.html">EXPERIENCE </a></li>
+  <li><a href="myeducation.html">EDUCATION </a></li>
+  <li><a href="myfamily.html">FAMILY </a></li>
+  <li><a href="mygallery.html">GALLERY </a></li>
+  <li><a href="myhobby.html">HOBBY </a></li>
+</ul>
+</center>
+
+ <center>
+    <div class="header">
+		<h1 style="color:maroon;font-size: 45px; margin-top: 20px;">GALLERY &#128248;</h1>
+		<h4><em>Here are the moments I've captured, the smiles, the places, and the memories that stay with me. Each photo tells a little story, holding onto the feelings and details I never want to lose.</em></h4>
+    </div>
+	
+<div class="category-cards">
+  <a href="mygallery.html" style="text-decoration: none;">
+    <div class="category-card">
+      <span class="emoji">📍</span>
+      <span class="text">Places</span>
+    </div>
+  </a>
+  <a href="mygallery2.html" style="text-decoration: none;">
+    <div class="category-card">
+      <span class="emoji">👥</span>
+      <span class="text">Friends</span>
+    </div>
+  </a>
+</div>
+
+<div class="music-player">
+  <audio controls loop>
+    <source src="about-you.mp3" type="audio/mpeg">
+  </audio>
+  <div class="music-info">🎵 About You - The 1975</div>
+</div>
+
+</center>
+
+<div style="margin-left: 110px;">
+<div class="gallery">
+<div class="gallery-item">
+  <a target="_blank" href="g1.jpg">
+    <img src="g1.jpg" alt="Stulang Beach, Johor Bahru" width="600" height="400">
+  </a>
+  <div class="desc">Stulang Beach, Johor Bahru</div>
+</div>
+
+<div class="gallery-item">
+  <a target="_blank" href="g3.jpg">
+    <img src="g3.jpg" alt="Kuala Lumpur" width="600" height="400">
+  </a>
+  <div class="desc">City Center, Kuala Lumpur</div>
+</div>
+
+<div class="gallery-item">
+  <a target="_blank" href="g6.jpg">
+    <img src="g6.jpg" alt="Cameron" width="600" height="400">
+  </a>
+  <div class="desc">Cameron Highlands</div>
+</div>
+
+<div class="gallery-item">
+  <a target="_blank" href="g4.jpg">
+    <img src="g4.jpg" alt="Market" width="600" height="400">
+  </a>
+  <div class="desc">Kea Farm Market, Cameron Highlands</div>
+</div>
+
+<div class="gallery-item">
+  <a target="_blank" href="g7.jpg">
+    <img src="g7.jpg" alt="Bekok" width="600" height="400">
+  </a>
+  <div class="desc">Takah Pengkoi, Bekok, Johor</div>
+</div>
+
+<div class="gallery-item">
+  <a target="_blank" href="g8.jpg">
+    <img src="g8.jpg" alt="Johor" width="600" height="400">
+  </a>
+  <div class="desc">Kopi 38, Johor Bahru</div>
+</div>
+
+<div class="gallery-item">
+  <a target="_blank" href="g9.jpg">
+    <img src="g9.jpg" alt="KL" width="600" height="400">
+  </a>
+  <div class="desc">Kuala Lumpur</div>
+</div>
+
+<div class="gallery-item">
+  <a target="_blank" href="g10.jpg">
+    <img src="g10.jpg" alt="Melaka" width="600" height="400">
+  </a>
+  <div class="desc">Klebang Beach, Melaka</div>
+</div>
+
+<div class="gallery-item">
+  <a target="_blank" href="g11.jpg">
+    <img src="g11.jpg" alt="KL" width="600" height="400">
+  </a>
+  <div class="desc">Bukit Bintang, Kuala Lumpur</div>
+</div>
+
+<div class="gallery-item">
+  <a target="_blank" href="g12.jpg">
+    <img src="g12.jpg" alt="PJ" width="600" height="400">
+  </a>
+  <div class="desc">Petaling Jaya</div>
+</div>
+
+<div class="gallery-item">
+  <a target="_blank" href="g13.jpg">
+    <img src="g13.jpg" alt="Cafe" width="600" height="400">
+  </a>
+  <div class="desc">Oh My Ice, Johor Bahru</div>
+</div>
+
+<div class="gallery-item">
+  <a target="_blank" href="g2.jpg">
+    <img src="g2.jpg" alt="Garden" width="600" height="400">
+  </a>
+  <div class="desc">Rose Garden</div>
+</div>
+
+<div class="gallery-item">
+  <a target="_blank" href="g14.jpg">
+    <img src="g14.jpg" alt="Melaka" width="600" height="400">
+  </a>
+  <div class="desc">Malacca City</div>
+</div>
+
+<div class="gallery-item">
+  <a target="_blank" href="g15.jpg">
+    <img src="g15.jpg" alt="Melaka" width="600" height="400">
+  </a>
+  <div class="desc">Melaka Butterfly and Reptile Sanctuary</div>
+</div>
+
+<div class="gallery-item">
+  <a target="_blank" href="g16.jpg">
+    <img src="g16.jpg" alt="JB" width="600" height="400">
+  </a>
+  <div class="desc">Jonkerwalk, Melaka</div>
+</div>
+
+</div>
+</div>
+
+<footer class="footer">
+  <div class="footer-bottom">
+    <p>© 2025 Fariesya Sofea Binti Nor Azam. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>
